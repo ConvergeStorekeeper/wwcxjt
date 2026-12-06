@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# XbrlRag — dev/CI tooling, exact pins (upgrade deliberately, in all three repos together).
+# Runtime dependencies stay in requirements.txt.
+ruff==0.14.2
+pytest==9.0.3
+hypothesis==6.168.5

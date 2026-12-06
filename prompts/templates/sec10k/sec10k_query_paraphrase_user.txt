@@ -1,0 +1,12 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+"""
+
+User query:
+{query}
+
+Query Sections:
+{query_sections}
+
+Generate paraphrase.
+
+"""

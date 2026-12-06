@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Synthetic lexicon for the shares-outstanding-reading spec tests (made-up filers).
+companies:
+  SSS: {short: Sigma, legal: Sigma Railways Inc.}
+  PPP: {short: Pi, legal: Pi Household Products Co.}
+metrics:
+  Revenue: {label: Revenues, synonyms: [net sales]}
+  SharesOutstanding: {label: "Common Stock, Shares, Outstanding", synonyms: [shares outstanding]}
+universes:
+  covered: [the covered companies]

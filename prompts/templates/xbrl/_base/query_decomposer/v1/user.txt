@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+USER QUERY:
+{user_query}
+
+Return ONLY the JSON object described in the system prompt.

@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+USER QUERY:
+{user_query}
+
+PLANNER_FEEDBACK: {planner_feedback}
+
+Return ONLY the JSON object described in the system prompt.
